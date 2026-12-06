@@ -63,6 +63,9 @@ intentional proof placeholders and is outside the default library build.
 The matching solutions supply proofs. [VERIFICATION.md](VERIFICATION.md)
 describes the checks and their requirements.
 
+The [verification report](VERIFICATION_REPORT.md) records the clean build
+and preserved comparator and kernel evidence.
+
 ## Licence
 
 This project is licensed under the [Apache License 2.0](LICENSE).

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "mathematical_source_sha256": "d70183512f39be074d6210ba26ce04e9104ec0458df12e259c557039b9befb9b",
+  "lean_toolchain": "leanprover/lean4:v4.36.0-rc1",
+  "compiler_commit": "c9afcddf514a6772bd4d649f7cfc04eff0b9f15e",
+  "mathlib_commit": "625d8914199bc567cca9b91f90e8e5afafa5ae51",
+  "path_mapping": {
+    "root": "The same relative paths under EhrhartPoly and comparators, and EhrhartPoly.lean.",
+    "companion": "Prefix the companion package's relative Lean module paths with vendor/moments/. Module names are preserved."
+  },
+  "compared_sources": {
+    "root_lean_files": 315,
+    "companion_lean_files": 232,
+    "files_with_different_bytes": 148,
+    "executable_token_mismatches": 0,
+    "noncomment_layout_mismatches": 0,
+    "path_tab_token_hash_ledger_sha256": "004e0bc28a4f0a53a416efe3e05fe6b3c45e3ec3bab7df2b8459cfbb982303c0"
+  },
+  "local_import_closures": {
+    "Challenge": {"root": 3, "companion": 6},
+    "Solution": {"root": 300, "companion": 117},
+    "Axioms": {"root": 301, "companion": 117},
+    "EhrhartPoly": {"root": 312, "companion": 119}
+  },
+  "comparator_configs_sha256": {
+    "comparators/comparator.json": "db30bd7334939f5c3b66d479dbb7e9d1203717bc147928db9bc687812099c77b",
+    "comparators/lean4lean.json": "5ef926481ff8346ab0929e1cea20fa19150dfa5b073c9a0ad5d4d541f45ee791"
+  },
+  "statement_ledger": "../statements.json",
+  "lean_source_ledger": "../lean-sources.json",
+  "allowed_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

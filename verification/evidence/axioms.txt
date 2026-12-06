@@ -1,0 +1,3 @@
+'EhrhartPoly.Comparator.theorem1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EhrhartPoly.Comparator.theorem1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EhrhartPoly.Comparator.theorem1_3' depends on axioms: [propext, Classical.choice, Quot.sound]

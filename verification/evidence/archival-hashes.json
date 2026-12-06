@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "historical_check_date": "2026-12-05",
+  "archival_method": "Verbatim excerpts omit full build output and local execution details. The original artifacts are identified by byte SHA-256.",
+  "artifacts": {
+    "default-verdict.txt": {
+      "original_artifact_sha256": "b9ccca20429ecc546a1bd567210d47b1b7e0fbc3bb42b8e2f19624014b1bf2c2",
+      "archived_artifact_sha256": "fbd73eb17a28b5b832bc9fd27f53d8b19d86b2c2d97cb11179b9fa633a31dcac",
+      "selection": "Selected verbatim lines from the original gzip-compressed Comparator output."
+    },
+    "default-status.tsv": {
+      "original_artifact_sha256": "fbc9865a740d993c930828daacba1ddf0d56b6b4dfad7a5a7cf40a0869d6aa3f",
+      "archived_artifact_sha256": "3a599dcbf6bd5f8999a52c0f170b3492247cecbfa329b61e1beda8abe738ec13",
+      "selection": "Selected verbatim status rows."
+    },
+    "lean4lean-verdict.txt": {
+      "original_artifact_sha256": "3427aa1ecc2dd250578ea2971ec390eb9aea340ea19a698b37977a11651f03f5",
+      "archived_artifact_sha256": "988f1ff4099120eb572af5b3e172fb14b687f54b3ab26ffc701239ba6165a3e5",
+      "selection": "Selected verbatim lines from the original gzip-compressed Comparator output."
+    },
+    "lean4lean-status.tsv": {
+      "original_artifact_sha256": "fbc9865a740d993c930828daacba1ddf0d56b6b4dfad7a5a7cf40a0869d6aa3f",
+      "archived_artifact_sha256": "3a599dcbf6bd5f8999a52c0f170b3492247cecbfa329b61e1beda8abe738ec13",
+      "selection": "Selected verbatim status rows."
+    },
+    "axioms.txt": {
+      "original_artifact_sha256": "78bb68d3dec7a438f3df3037458dbfda51c7c8886eeda4fc6b58dc2f002bdcab",
+      "archived_artifact_sha256": "78bb68d3dec7a438f3df3037458dbfda51c7c8886eeda4fc6b58dc2f002bdcab",
+      "selection": "Verbatim original output."
+    },
+    "lean4lean-launcher.txt": {
+      "original_artifact_sha256": "323542163e8d4f9751a02f452c74550cf60e6b007dccbdf13fed7c8535c3cada",
+      "archived_artifact_sha256": "a71e3f3d5fd4ddb0dac09f134d66b323422b6bc3420cc304576ddbc5b0c55a7b",
+      "selection": "Verbatim exit-status line after Comparator and the axiom checks completed."
+    }
+  },
+  "default_outer_launcher_exit": 0,
+  "lean4lean_outer_launcher_exit": 2
+}

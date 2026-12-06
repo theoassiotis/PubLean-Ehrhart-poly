@@ -1,0 +1,46 @@
+Mathematical source ID: d70183512f39be074d6210ba26ce04e9104ec0458df12e259c557039b9befb9b
+Clean build input commit: 61e4dcca43902d83ccc11fc28461886210ac5d2a
+Build input tree: 44e79e271652b8298a3d66456d4152b570ccc621
+Linux 6.18.64 x86_64
+Python 3.12.14
+Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu, commit c9afcddf514a6772bd4d649f7cfc04eff0b9f15e, Release)
+Lake version 5.0.0-src+c9afcdd (Lean version 4.36.0-rc1)
+leanprover/lean4:v4.36.0-rc1
+leanprover/lean4:v4.36.0-rc1
+
+Command: python3 verification/check.py
+Exit status: 0
+Source snapshot: 575 files checked.
+Lean source contracts: 547.
+Local companion dependency and exact public pins checked.
+Three challenge statements and isolated placeholders checked.
+
+Command: LAKE_CACHE_DIR= taskset -c 0-2 lake build
+Started: 2026-12-06T21:29:59Z
+Finished: 2026-12-06T21:39:57Z
+Exit status: 0
+Full build output SHA-256: b1e2fcbc8e4960b11694fe579bbefe37ea7f98839d25a2df188eff2b3959dbaf
+Selected build output:
+⚠ [6736/6800] Built Moments.UnitaryMoments (6.1s)
+✔ [8523/8827] Built Moments.BumpGamburd (7.8s)
+✔ [8823/8827] Built EhrhartPoly.Unitary.PolynomialExistence (2.0s)
+✔ [8825/8827] Built EhrhartPoly (2.3s)
+Build completed successfully (8827 jobs).
+
+Verified compiled import of Moments.UnitaryMoments:
+vendor/moments/.lake/build/lib/lean/Moments/UnitaryMoments.olean
+
+Root and companion lockfile SHA-256:
+3cd989669d3d1d510e43890664054d94fe53eed8238843d88d1191b4cd563b25  lake-manifest.json
+fbc01a45d59eb911768337f9c6730baed97d4e98f39ecc2687ea10c752f37b36  vendor/moments/lake-manifest.json
+
+Public dependency Git heads verified against both manifests:
+mathlib	625d8914199bc567cca9b91f90e8e5afafa5ae51	https://github.com/leanprover-community/mathlib4.git
+plausible	c2d7840c65673533e15b499f25beecdc6227f7d8	https://github.com/leanprover-community/plausible
+LeanSearchClient	9d39f9bb0c30aa2f6200808805ff16e6ce950890	https://github.com/leanprover-community/LeanSearchClient
+importGraph	b3cc36c295aa5e3e3c0197b09a6556298e710447	https://github.com/leanprover-community/import-graph
+proofwidgets	17137fad38a2cc782ff00b323a13c3a991d085ab	https://github.com/leanprover-community/ProofWidgets4
+aesop	cbdde3aa2665915fb286c48bcd4cdf885c629511	https://github.com/leanprover-community/aesop
+Qq	6d26f8bb4b2bb78f929ad160feac508866821316	https://github.com/leanprover-community/quote4
+batteries	4453b52d2468f4c346a8711d728c0742e7483c9b	https://github.com/leanprover-community/batteries
+Cli	34d2efffcb6dc8d5f3537cf6a7f88bfaa999ec49	https://github.com/leanprover/lean4-cli

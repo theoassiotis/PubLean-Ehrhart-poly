@@ -1,0 +1,11 @@
+Resolving dependencies
+Building Challenge
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, EhrhartPoly.Comparator.theorem1_1, EhrhartPoly.Comparator.theorem1_2, EhrhartPoly.Comparator.theorem1_3, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, EhrhartPoly.Comparator.theorem1_1, EhrhartPoly.Comparator.theorem1_2, EhrhartPoly.Comparator.theorem1_3, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running lean4lean kernel on solution
+checked 66541 declarations
+lean4lean kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

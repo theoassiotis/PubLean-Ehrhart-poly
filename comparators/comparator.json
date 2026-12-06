@@ -1,0 +1,10 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "EhrhartPoly.Comparator.theorem1_1",
+    "EhrhartPoly.Comparator.theorem1_2",
+    "EhrhartPoly.Comparator.theorem1_3"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

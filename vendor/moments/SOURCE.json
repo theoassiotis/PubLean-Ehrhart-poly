@@ -1,0 +1,6 @@
+{
+  "description": "Unitary moment and Gelfand–Tsetlin lattice-count library",
+  "paper": "https://arxiv.org/abs/1905.06072v2",
+  "source_sha256": "c90c639c458025c412d8df5d7650f2e8702a9d22d6790c25ea78bf4d747dd496",
+  "external_dependencies": "lake-manifest.json"
+}

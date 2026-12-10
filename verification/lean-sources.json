@@ -368,7 +368,7 @@
     "executable_token_sha256": "dd09b8556d5f6fd4b084ed4ff71a86443d300ab20ee8ca2f24f081b9f7392fce"
   },
   "EhrhartPoly/SpAnalyticPort/GTHaarExpansion.lean": {
-    "sha256": "ab11d970ed5d828473c40c89ea5b8f28c039498e3dc3edddbbab24a6b419232d",
+    "sha256": "7daf848b90ebfe8b19f24a14e92e50387e0b188985953208ea670a44115975ac",
     "executable_token_sha256": "cf7604f31766afb75e2ac33eeb3c7582bfaad3160810f83bc7d5feeec9a06f56"
   },
   "EhrhartPoly/SpAnalyticPort/GTMatrixPolynomial.lean": {
@@ -444,7 +444,7 @@
     "executable_token_sha256": "e5c204c1997447225a4744f262cf8f3a148443740b292cede1aa65c20391722f"
   },
   "EhrhartPoly/SpAnalyticPort/PatternFourier.lean": {
-    "sha256": "ae62e0066a9e3b2bab0629165286cae98f5fab80a0d1ae55af8a26c36b898e6c",
+    "sha256": "dbe3ed24bddfa705d2e64380b83183b8d16d32cc73e7cd8c516b3d08023fb9cd",
     "executable_token_sha256": "60c13514f5007ebcf00d590523e4f88c9f6f579732b73ab46b8a923709ac206e"
   },
   "EhrhartPoly/SpAnalyticPort/PolynomialCasimirChain.lean": {
@@ -604,7 +604,7 @@
     "executable_token_sha256": "bae734f4ad6bbbd733a03e0e89bbe8817f79824a4e54771aac699b856b0be32c"
   },
   "EhrhartPoly/SpAnalyticPort/SymplecticHaarCount.lean": {
-    "sha256": "29e5e379df2d5b967cbffbb1d83fe566df69e7db3382a64143e3fb87f6c570ad",
+    "sha256": "ee8131e89319610f5ab84d1cad9edddf68f96857b0170fbe75e2b25a0e341525",
     "executable_token_sha256": "f438a1233880605a86e599207951352ea32c088d2c6fdf041d09586af20b3c0a"
   },
   "EhrhartPoly/SpAnalyticPort/SymplecticLieContractions.lean": {
@@ -1300,7 +1300,7 @@
     "executable_token_sha256": "75be919520ee8565228250bc88538089d5eb699167034b6fd1878c30f482424e"
   },
   "vendor/moments/Moments/BumpGamburd.lean": {
-    "sha256": "28490be45738edaed04e0a5f6aa8e3d74e9be1104294e70a1b3afee059f11c21",
+    "sha256": "bc50b9139d30106d73f28e7c36ecaae3e275434c29cc227b0bce8d23474f752c",
     "executable_token_sha256": "d21c18c4d2dfee1951e107b35afcc90d47998c3b2821d895537035ba00b6d6fd"
   },
   "vendor/moments/Moments/CentralIndices.lean": {
@@ -1448,7 +1448,7 @@
     "executable_token_sha256": "17b2f82a996f1555e0b20815bb114937443d574a12e9a5252a7fde907d82539c"
   },
   "vendor/moments/Moments/HankelDerivatives.lean": {
-    "sha256": "4c225069cc85d81746b4757df398aee398b044167d2afd7c6576fe6b2367b64c",
+    "sha256": "c452f57caa0ab95b93113ca6f61736443b9f5cd0a5ed241cd21bc72c85885682",
     "executable_token_sha256": "f1acbab4fd33b19d60cf11890eaedab99f52ce2080649af7b0170e8065874b6a"
   },
   "vendor/moments/Moments/HankelDetDecay.lean": {
@@ -1508,7 +1508,7 @@
     "executable_token_sha256": "42639b5c749c4da008c9dfce8b0c102ad75bbb0f60209d5951a976a1703db023"
   },
   "vendor/moments/Moments/LatticeEstimate.lean": {
-    "sha256": "ba1bef7c648961031f9f4709dc1a371ac149cc20c729c1e1e489fa485fb788e9",
+    "sha256": "9b821b1dd64504ba694aa796b3e2a35ab0f2c67ef22e65e21b561e01aa214a0d",
     "executable_token_sha256": "c63c201bff30e824121545daff33bbb062cd04c2cacee145a608c5714db8e84c"
   },
   "vendor/moments/Moments/LatticePoints.lean": {
@@ -1524,7 +1524,7 @@
     "executable_token_sha256": "e0a33b1d15d3417507a078da1b7284c176bc1545cd409324b85b5bea872139d5"
   },
   "vendor/moments/Moments/MainReduction.lean": {
-    "sha256": "e9620ae63ecc2e6df0eeda8309de7eaad24674d8cc3a58f67e70728e5af5013a",
+    "sha256": "2daa40ddd84f30e6e2d6502e5a18282c1ad3fd6a0350de8c8c2106185fec13bc",
     "executable_token_sha256": "0c4ed8899c1783eedbf5b5099f1d3b6a122211e4cde73babc014296bf8dc5e37"
   },
   "vendor/moments/Moments/MatrixCharacters.lean": {
@@ -1552,7 +1552,7 @@
     "executable_token_sha256": "38b7b1f8b8a48b52c9ad18a3ab2c6b71a6cdd4d8d681e188192f79ba4ae27cad"
   },
   "vendor/moments/Moments/MomentProjection.lean": {
-    "sha256": "4ce9fe50b337b45007675f200fce26fd5cb0940890d24eeaa4d376d015105e75",
+    "sha256": "1512c5a61e3d0f92d0bc08c1db13f02a1d07a0da8b520b9d0b3fd31d9619d92a",
     "executable_token_sha256": "9811a44f9ce402a93fbfcca692ddd6d3a7579d0b4b90f1b6b9b5aacc5979d2d9"
   },
   "vendor/moments/Moments/NormalizedFirstMoment.lean": {
@@ -1716,7 +1716,7 @@
     "executable_token_sha256": "b035e56a42105f90328b42f74a40e90a7faf57fa4ca6b1ba9a54d6d194298eed"
   },
   "vendor/moments/Moments/SchurExpansion.lean": {
-    "sha256": "ef2f68982c4caa5be573a7ca0cdfc4b5ea6c3e7fe68266258bbf3f044f73f3b4",
+    "sha256": "090744e5bc7a1668499306281ed6226fed267277cb4bb82ac77f19cf5e158abb",
     "executable_token_sha256": "0703425e0161d282c79e6cb3c89debefb90765254c06bfe0b7f94ecfb56e660d"
   },
   "vendor/moments/Moments/SchurReduction.lean": {
@@ -1864,7 +1864,7 @@
     "executable_token_sha256": "2b78781c391e27e53845574cca09e92505795f64dc300cd6da8b55c38fe2cce4"
   },
   "vendor/moments/Moments/UnitaryMoments.lean": {
-    "sha256": "df802e2dc14eb4e75b41f9eaedb2a40702de6b85a71fae27b44f23ee993be095",
+    "sha256": "505c9de5262464419943c8abc3368fe0bb8ae52f1f262d5873ae5e180a36f4de",
     "executable_token_sha256": "7e015a5dd9751d24f96c84eb051df1a4b3f24ee6394aa6fd70c7c0b31b3f9db8"
   },
   "vendor/moments/Moments/UnitarySchurDistinct.lean": {
@@ -1948,7 +1948,7 @@
     "executable_token_sha256": "8338493d0228536fbe859c57793d19f7338a4372f6822765cdaf2b8740c28fb4"
   },
   "vendor/moments/QICLean/Analysis/OrthogonalResolution.lean": {
-    "sha256": "8376e8b5cc38ce6d321b0f31d0f83554ce1ab3e2f496e312571269e78a944f6c",
+    "sha256": "2a828ea79b5721c6e02368389a1ae7a9e03aed34273e3c1baa6ae207ddb0dc3e",
     "executable_token_sha256": "3c79d52ca488d75682b477376ec186e3e7ca2db9389481d081a72bc7752942ce"
   },
   "vendor/moments/QICLean/Analysis/PhaseError.lean": {
@@ -1980,7 +1980,7 @@
     "executable_token_sha256": "e43c2d326ae44cba89a6a35e985b55ba578895cec99d96ad6375d67caae9e56c"
   },
   "vendor/moments/QICLean/Analysis/SurprisalMoment.lean": {
-    "sha256": "e4bd732b95320e28cb3b79403d4018d8a9042b9310663c01da89b6c1a4ed43e8",
+    "sha256": "66c9161237edebd1a77cd280ec83bf492eb464fab6882c91aefa2828f20b04f0",
     "executable_token_sha256": "d1c779266832376d06b29de8131a9022c6b4ef54681e1cb1427240a753d3b4c9"
   },
   "vendor/moments/QICLean/Analysis/TraceCFC.lean": {
@@ -2020,7 +2020,7 @@
     "executable_token_sha256": "4a0919550f311df184bb6e5703395a0a2363b5718d97e6a13f9ab16bc1f8459c"
   },
   "vendor/moments/QICLean/Entropy/GapSurprisal.lean": {
-    "sha256": "08427ebbd47e218a32d02084af571cc1fa9b09790d167c643742f7b57cdb797f",
+    "sha256": "a20e014faf7aa4315fff92c104acfbd41984eb2927286273fc15a46382ea3803",
     "executable_token_sha256": "0bf94962e20004c777bc114daff646eaefe1e2b9de2e21a26336e920b7ecf82d"
   },
   "vendor/moments/QICLean/Entropy/LocalLift.lean": {

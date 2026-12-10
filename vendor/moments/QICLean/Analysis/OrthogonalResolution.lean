@@ -116,18 +116,18 @@ theorem prod {Q : κ → Matrix n n ℂ} (hQ : IsOrthogonalResolution Q)
     rw [Fintype.sum_prod_type]
     simp_rw [← Finset.mul_sum, hQ.sum_eq, mul_one, hP.sum_eq]
 
-/-- A function of the first coordinate of a product resolution recovers the
-first resolution. This is the marginal calculation in OpenAI area-law Section 7,
-lines 553–560, and the joint label calculations in Lemma 6.1. -/
+/-- Pulling a function back along the first projection of a product resolution
+gives the same operator as applying the function to the first resolution.
+Summing over the second index uses its resolution of the identity. -/
 theorem prod_hom_fst {Q : κ → Matrix n n ℂ} (hQ : IsOrthogonalResolution Q)
     (hPQ : IsOrthogonalResolution fun p : ι × κ => P p.1 * Q p.2) (f : ι → ℂ) :
     hPQ.hom (fun p => f p.1) = hP.hom f := by
   rw [hom_apply, hom_apply, Fintype.sum_prod_type]
   simp only [← Finset.smul_sum, ← Finset.mul_sum, hQ.sum_eq, mul_one]
 
-/-- A function of the second coordinate of a product resolution recovers the
-second resolution. This is the marginal calculation in OpenAI area-law Section 7,
-lines 553–560, and the joint label calculations in Lemma 6.1. -/
+/-- Pulling a function back along the second projection of a product resolution
+gives the same operator as applying the function to the second resolution.
+Summing over the first index uses its resolution of the identity. -/
 theorem prod_hom_snd {Q : κ → Matrix n n ℂ} (hQ : IsOrthogonalResolution Q)
     (hPQ : IsOrthogonalResolution fun p : ι × κ => P p.1 * Q p.2) (f : κ → ℂ) :
     hPQ.hom (fun p => f p.2) = hQ.hom f := by

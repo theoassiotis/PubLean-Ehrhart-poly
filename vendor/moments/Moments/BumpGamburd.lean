@@ -86,7 +86,7 @@ theorem bumpGamburd {k β : ℕ} (hβ : 0<β) : BGIdentity k β := by
 theorem momentCountIdentity {k β : ℕ} (hβ : 0<β) : MomentCountIdentity k β :=
   momentCountIdentity_of_BG (bumpGamburd hβ)
 
-/-- Proposition 2.12, now using the proved random-matrix moment identity. -/
+/-- Proposition 2.12 follows from the Haar moment-count identity. -/
 theorem proposition_2_12 {k β : ℕ} (hβ : 0<β) (N : ℕ) :
     moment N k β=(Fintype.card (Arrays N k β):ℝ) :=
   proposition_2_12_of_2_8 (momentCountIdentity hβ) N

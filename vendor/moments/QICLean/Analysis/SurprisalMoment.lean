@@ -17,8 +17,8 @@ variable {ι : Type*} [Fintype ι]
 noncomputable def surprisalMoment (p : ι → ℝ) (u : ℝ) : ℝ :=
   ∑ i, p i * Real.exp (u * -Real.log (p i))
 
-/-- The probability that the surprisal deviates from `S` by more than `w`.
-Area-law manuscript, Lemma 3.1, `eq:initial-tail-probability`. -/
+/-- The probability that the surprisal deviates from `S` by more than `w`,
+computed by summing the weights of the corresponding outcomes. -/
 noncomputable def surprisalTail (p : ι → ℝ) (S w : ℝ) : ℝ :=
   ∑ i, if w < |-Real.log (p i) - S| then p i else 0
 

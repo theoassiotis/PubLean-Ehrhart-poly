@@ -155,8 +155,8 @@ theorem log_sq_le_cutLogBudget {i : ι} (hi : i ∈ Cr) :
     (fun i _ ↦ sq_nonneg _) hi
   linarith
 
-/-- The endpoint `r = 1 / (32 √((1 + ϑ) ℬ))` of the admissible interval of the
-manuscript. -/
+/-- The radius `r = 1 / (32 √((1 + ϑ) ℬ))` for the admissible interval in the
+surprisal moment bound. -/
 noncomputable def tailRadius (ϑ B : ℝ) : ℝ := 1 / (32 * Real.sqrt ((1 + ϑ) * B))
 
 theorem gap_surprisalMoment (hherm : ∀ i, (h i).IsHermitian) (hc₀ : 0 ≤ c₀)

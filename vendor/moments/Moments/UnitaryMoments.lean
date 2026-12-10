@@ -93,12 +93,12 @@ theorem characteristic_continuous (N : ℕ) :
   intro θ hθ
   positivity
 
-/-- The still-required identity in Proposition 2.8, expressed with the analytic moment. -/
+/-- Proposition 2.8 identifies the Haar-unitary moment with the Gelfand–Tsetlin count. -/
 def MomentCountIdentity (k β : ℕ) : Prop :=
   ∀ N, moment N k β = (Fintype.card (GT N k β) : ℝ)
 
-/-- Reduction only: a proof of Proposition 2.8 gives Proposition 2.12.
-This theorem does not assert or assume that the missing identity has been proved. -/
+/-- Proposition 2.12 follows from the assumed moment-count identity of Proposition 2.8.
+The pattern–array counting equivalence converts one count into the other. -/
 theorem proposition_2_12_of_2_8 {k β : ℕ} (h : MomentCountIdentity k β) (N : ℕ) :
     moment N k β = (Fintype.card (Arrays N k β) : ℝ) := by
   rw [h N, count_eq]

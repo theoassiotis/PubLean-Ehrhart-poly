@@ -6,7 +6,7 @@ import EhrhartPoly.SpAnalyticPort.JointHaar
 # The actual determinant-product Haar average as a finite GT expansion
 
 The coefficients are actual Haar integrals of the continuous spectral GT
-functions. Their general vanishing remains a separate mathematical obligation.
+functions. `spGTHaarAverage_eq_zero` gives vanishing for nonzero signatures.
 -/
 
 noncomputable section

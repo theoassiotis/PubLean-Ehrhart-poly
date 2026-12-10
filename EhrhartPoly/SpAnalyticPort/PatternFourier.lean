@@ -4,9 +4,9 @@ import EhrhartPoly.SpAnalyticPort.SymplecticMoments
 /-!
 # Angular projection of the symplectic pattern generating function
 
-This proves the count-extraction half of Proposition 4.1 directly. The separate
-Haar/character identity is still needed to identify this finite generating
-function with the average of actual characteristic polynomials.
+Angular integration extracts the count in Proposition 4.1.
+`jointHaarGenerating_eq_patternGenerating` in `SymplecticHaarCount.lean`
+identifies this generating function with the characteristic-polynomial average.
 -/
 
 noncomputable section

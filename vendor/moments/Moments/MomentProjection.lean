@@ -94,14 +94,14 @@ theorem moment_eq_torus_average (N k β : ℕ) :
       exact Filter.Eventually.of_forall (fun U => (hprod U).symm)
     _ = _ := integral_integral_swap (jointIntegrand_integrable N k β)
 
-/-- Exact remaining analytic input: the joint Haar-unitary expectation is the
-GT character sum (the Bump–Gamburd identity followed by its GT expansion). -/
+/-- The joint Haar-unitary expectation equals the Gelfand–Tsetlin character sum.
+`Moments.Analytic.bumpGamburd` proves the identity for `0 < β` in `BumpGamburd.lean`. -/
 def BGIdentity (k β : ℕ) : Prop :=
   ∀ (N : ℕ) (θ : UnitAddTorus (Fin k)),
     (phaseAverage N k β θ:ℂ) = Projection.generatingFunction N k β θ
 
-/-- All phase integration, normalization, Fubini and coefficient extraction is proved.
-The pointwise character identity remains an explicit hypothesis. -/
+/-- Given the pointwise character identity, phase integration and coefficient
+extraction give the moment-count identity. -/
 theorem momentCountIdentity_of_BG {k β : ℕ} (hBG : BGIdentity k β) : MomentCountIdentity k β := by
   intro N
   apply Complex.ofReal_injective
@@ -115,7 +115,7 @@ theorem momentCountIdentity_of_BG {k β : ℕ} (hBG : BGIdentity k β) : MomentC
     _ = (Fintype.card (GT N k β):ℂ) := Projection.coefficient_extraction N k β
     _ = _ := by simp
 
-/-- Conditional only on the remaining pointwise Bump–Gamburd/GT identity. -/
+/-- Theorem 1.1 follows from the pointwise Bump–Gamburd identity in its GT form. -/
 theorem theorem1_1_of_BG (k β : ℕ) (hk : 0 < k) (hβ : 0 < β) (hBG : BGIdentity k β) :
     MainTheorem k β hβ :=
   theorem1_1_of_moment_identity k β hk hβ (momentCountIdentity_of_BG hBG)

@@ -60,8 +60,8 @@ theorem laplaceMoment_hasDerivAt (n : ℕ) (t : ℂ) :
 /-- The scalar g in the paper is the zeroth exponential moment. -/
 def g : ℂ → ℂ := laplaceMoment 0
 
-/-- The displayed notation g^{(n)} is now proved to be its actual n-th complex
-derivative, for every n and every parameter value. -/
+/-- The exponential moment of order `n` equals the `n`-th complex derivative of `g`
+at every parameter value. -/
 theorem iteratedDeriv_g (n : ℕ) : iteratedDeriv n g=laplaceMoment n := by
   induction n with
   | zero => rfl

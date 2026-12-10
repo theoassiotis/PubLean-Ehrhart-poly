@@ -5,7 +5,7 @@ namespace Moments.Analytic
 open Filter Asymptotics
 noncomputable section
 
-/-- The quantitative lattice estimate required in Theorem 1.1, now proved.
+/-- The quantitative lattice estimate used in Theorem 1.1.
 It follows from the unit-cube volume sandwich and an explicit interior point. -/
 theorem latticeEstimate (k β : ℕ) (hk : 0 < k) (hβ : 0 < β) : LatticeEstimate k β hβ := by
   obtain ⟨c,r,hr,hball⟩ := Lattice.region_contains_ball k β hβ

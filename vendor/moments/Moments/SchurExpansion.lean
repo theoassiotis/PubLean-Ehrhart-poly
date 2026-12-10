@@ -3,8 +3,8 @@ import Moments.TableauContent
 /-!
 The rectangular Schur polynomial is defined by the paper's tableau expansion.
 `schur_quotient_eq` proves that the quotient displayed in §2.2 is exactly our
-GT Fourier sum. This is a combinatorial identity; the Haar integral identity
-with this quotient still requires the Bump–Gamburd argument.
+GT Fourier sum. The separate Haar integral identity follows from
+`Moments.Analytic.bumpGamburd` in `BumpGamburd.lean`.
 -/
 namespace Moments.Tableaux
 open Finset

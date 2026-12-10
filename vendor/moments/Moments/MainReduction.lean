@@ -3,11 +3,11 @@ import Moments.UnitaryMoments
 import Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar
 
 /-!
-The exact statement of Theorem 1.1 and its reduction to two mathematical inputs.
-The lattice input is proved in `Moments.LatticeEstimate`; the remaining analytic
-input is reduced to a pointwise character identity in `Moments.MomentProjection`.
-`theorem1_1_of_inputs` remains a conditional assembly lemma, with no proof
-placeholder declarations supplying its inputs.
+Theorem 1.1 follows from a moment-count identity and a quantitative lattice
+estimate. `theorem1_1_of_inputs` takes both results as hypotheses.
+`Moments.LatticeEstimate` proves the lattice estimate, and
+`Moments.MomentProjection` derives the moment-count identity from the
+pointwise character identity.
 -/
 namespace Moments
 namespace Lattice
@@ -68,9 +68,9 @@ def MainTheorem (k β : ℕ) (hβ : 0 < β) : Prop :=
     (N:ℝ)^(k^2*β^2-k+1))
   =O[atTop] (fun N : ℕ => (N:ℝ)^(k^2*β^2-k))
 
-/-- All remaining assembly is proved: Proposition 2.8 plus the quantitative lattice
-estimate imply Theorem 1.1. The inputs are explicit hypotheses in this helper;
-the lattice input is discharged in `theorem1_1_of_moment_identity`. -/
+/-- Proposition 2.8 and the quantitative lattice estimate imply Theorem 1.1.
+`theorem1_1_of_moment_identity` supplies the lattice estimate and takes the
+moment-count identity as its mathematical input. -/
 theorem theorem1_1_of_inputs (k β : ℕ) (hk : 0 < k) (hβ : 0 < β)
     (hmoment : MomentCountIdentity k β) (hlattice : LatticeEstimate k β hβ) :
     MainTheorem k β hβ := by

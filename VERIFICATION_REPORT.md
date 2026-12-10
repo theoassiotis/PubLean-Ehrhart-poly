@@ -33,9 +33,10 @@ extended launcher exited 2 after the successful Comparator and axiom steps.
 [Axiom reports](verification/evidence/axioms.txt) ·
 [Archive hashes and exit statuses](verification/evidence/archival-hashes.json)
 
-The source comparison covered all 315 root Lean inputs and 232 companion files,
-including every local module in the challenge and solution import closures.
-The executable tokens and non-comment line layout agree. Package resolution
+The source comparison for the December 6 build covered 315 root Lean inputs
+and 232 companion files, including every local module in the challenge and
+solution import closures. The current source has the same executable tokens
+and non-comment line layout. Package resolution
 uses `vendor/moments` under the original module names, with the same public
 dependency pins and Lean settings. The challenge and solution signatures,
 Haar definitions, proof assembly, Comparator configs and permitted axiom

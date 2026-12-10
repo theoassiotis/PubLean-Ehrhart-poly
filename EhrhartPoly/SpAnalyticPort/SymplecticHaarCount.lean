@@ -36,7 +36,7 @@ theorem rectangularSymplecticSchur_repeatedPhases (N k β : ℕ) (θ : Fin k →
   intro p _
   exact repeatedPhase_monomial p θ
 
-/-- The previously separate analytic and finite generating functions agree pointwise. -/
+/-- The joint Haar generating function equals the finite pattern generating function. -/
 theorem jointHaarGenerating_eq_patternGenerating (N k β : ℕ) (θ : Fin k → Angle) :
     jointHaarGenerating N k β θ = patternGenerating N k β θ := by
   have h : jointHaarGenerating N k β θ = averageCharacteristicProduct N (2*(k*β))

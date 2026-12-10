@@ -9,7 +9,8 @@ The statement scope is Theorems 1.1–1.3 of Assiotis, Eriksson and Ni,
 
 ## Fresh production build · 10 December 2026
 
-Source commit `3a3c4f20e01ce950b1bd7921a1b6a44da81b9930`
+Source tree `09ccfc93804399d13eb9a131d43a8197c3da8cec`, available at
+commit `465cdb3b82e0d3982cbea540ad312c99654abb02`
 passed the ordinary `lake build` in a fresh Linux x86-64 checkout (8,827 Lake jobs,
 exit 0). The source checker also passed. The build used Lean `v4.36.0-rc1`
 and the locked Mathlib revision. Build artifacts were reused only for
@@ -19,6 +20,10 @@ The Mathlib cache download timed out after HTTP 403 responses. The build used th
 The terminal wrapper reported exit 1 after Lake logged exit 0. A direct
 `lake build --no-build` confirmed that all targets were up to date (exit 0).
 [Commands, versions, and build evidence](verification/evidence/clean-build-2026-12-10.txt)
+
+The [source-tree binding](verification/evidence/release-source-binding.json)
+identifies these build inputs independently of commit metadata. The retained
+build record and its outcomes are unchanged.
 
 ## Clean production build · 6 December 2026
 

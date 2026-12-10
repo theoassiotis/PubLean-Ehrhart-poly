@@ -1,0 +1,9 @@
+{
+  "recorded_source_commit": "3a3c4f20e01ce950b1bd7921a1b6a44da81b9930",
+  "source_commit": "465cdb3b82e0d3982cbea540ad312c99654abb02",
+  "source_tree": "09ccfc93804399d13eb9a131d43a8197c3da8cec",
+  "source_trees_identical": true,
+  "build_evidence": "verification/evidence/clean-build-2026-12-10.txt",
+  "build_evidence_sha256": "fffca9aa97917569af31dc0d7eab6192ace0ba828761007916809e20ac120b0b",
+  "mathematical_source_sha256": "d70183512f39be074d6210ba26ce04e9104ec0458df12e259c557039b9befb9b"
+}

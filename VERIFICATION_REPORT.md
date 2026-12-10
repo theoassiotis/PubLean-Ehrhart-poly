@@ -7,6 +7,19 @@ The statement scope is Theorems 1.1–1.3 of Assiotis, Eriksson and Ni,
 [Paper, arXiv:2111.07879v2](https://arxiv.org/abs/2111.07879v2) ·
 [Mathematical correspondence](CORRESPONDENCE.md)
 
+## Fresh production build · 10 December 2026
+
+Source commit `3a3c4f20e01ce950b1bd7921a1b6a44da81b9930`
+passed the ordinary `lake build` in a fresh Linux x86-64 checkout (8,827 Lake jobs,
+exit 0). The source checker also passed. The build used Lean `v4.36.0-rc1`
+and the locked Mathlib revision. Build artifacts were reused only for
+pinned public dependencies. The project and its bundled
+`vendor/moments` dependency were compiled from the checkout.
+The Mathlib cache download timed out after HTTP 403 responses. The build used the available pinned public artifacts.
+The terminal wrapper reported exit 1 after Lake logged exit 0. A direct
+`lake build --no-build` confirmed that all targets were up to date (exit 0).
+[Commands, versions, and build evidence](verification/evidence/clean-build-2026-12-10.txt)
+
 ## Clean production build · 6 December 2026
 
 The default `lake build` passed all **8,827 jobs** (exit 0) on Linux x86-64
@@ -44,7 +57,6 @@ policy agree with the historical inputs. The statement ledger includes the
 scope of each result. [Source binding](verification/evidence/source-binding.json) ·
 [Exact statements](verification/statements.json)
 
-The December 6 run covers the source checks and ordinary production build.
-Comparator, standalone proof-export replay, and independent kernel checks
-were not rerun for this snapshot. The archived verdicts apply through the
-source correspondence above.
+The December 6 and December 10 runs cover source checks and ordinary
+production builds. The Comparator and kernel verdicts are the December 5
+results described above.
